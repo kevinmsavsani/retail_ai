@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+pydantic
+anthropic
+mcp
+python-dotenv
+requests
